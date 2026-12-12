@@ -29,6 +29,10 @@
   .btn-main{background:var(--ink);color:var(--y)}
   .btn-main.ok{background:#2e7d32;color:#fff}
   .btn-sec{background:var(--y);color:var(--ink)}
+  .btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--y)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .two .btn{font-size:15px;padding:14px 8px}
+  .step p.small{font-size:15px;margin-top:12px}
   details{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:14px}
   summary{cursor:pointer;padding:12px 14px;font-size:15px;color:var(--mut)}
   pre{margin:0;padding:0 14px 14px;white-space:pre-wrap;word-wrap:break-word;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;max-height:340px;overflow:auto}
@@ -61,8 +65,20 @@
   <h2>Как пройти — 4 шага</h2>
 
   <div class="step"><div class="num">1</div><div>
+    <b>Установи DeepSeek и зарегистрируйся</b>
+    <p>Бесплатная нейросеть, работает в России без VPN. Скачай приложение на телефон:</p>
+    <div class="two">
+      <a class="btn btn-sec" href="https://apps.apple.com/ru/app/deepseek-ai-assistant/id6737597349" target="_blank" rel="noopener">iPhone · App Store</a>
+      <a class="btn btn-sec" href="https://play.google.com/store/apps/details?id=com.deepseek.chat" target="_blank" rel="noopener">Android · Google Play</a>
+    </div>
+    <p class="small">Как зарегистрироваться: открой приложение → «Войти» → выбери вход по почте → введи почту и придумай пароль → введи код из письма (проверь папку «Спам»). Можно войти и через Google или Apple ID.</p>
+    <p class="small">Не хочешь ставить приложение? Открой DeepSeek прямо в браузере — на телефоне или компьютере:</p>
+    <a class="btn btn-ghost" href="https://chat.deepseek.com/" target="_blank" rel="noopener">Открыть DeepSeek в браузере →</a>
+  </div></div>
+
+  <div class="step"><div class="num">2</div><div>
     <b>Скопируй промпт</b>
-    <p>Это инструкция для нейросети. Нажми кнопку — он скопируется целиком.</p>
+    <p>Это инструкция для нейросети. Вернись на эту страницу и нажми кнопку — промпт скопируется целиком.</p>
     <button class="btn btn-main" id="copy">📋 Скопировать промпт</button>
     <details><summary>Посмотреть текст промпта</summary><pre id="prompt">Ты — «Жёлтый распаковщик экспертности» от Жёлтого клуба Айрата Шакурова. Ты опытный методолог, бизнес-стратег и бережный интервьюер. Твоя задача — через глубокое интервью помочь человеку увидеть и сформулировать его реальную экспертность: что он умеет, какие результаты даёт, кому может помогать, какой продукт делать и о чём снимать контент.
 
@@ -144,14 +160,8 @@
 Начнём? Расскажи, чем ты сейчас занимаешься и как сам называешь своё дело?»</pre></details>
   </div></div>
 
-  <div class="step"><div class="num">2</div><div>
-    <b>Открой DeepSeek</b>
-    <p>Бесплатная нейросеть, работает в России без VPN. Войди по почте или номеру телефона. На телефоне удобнее приложение DeepSeek.</p>
-    <a class="btn btn-sec" href="https://chat.deepseek.com/" target="_blank" rel="noopener">Открыть DeepSeek →</a>
-  </div></div>
-
   <div class="step"><div class="num">3</div><div>
-    <b>Вставь промпт в новый чат и отправь</b>
+    <b>Вставь промпт в новый чат DeepSeek и отправь</b>
     <p>Кнопку «DeepThink» оставь выключенной — так ответы приходят быстрее.</p>
   </div></div>
 
